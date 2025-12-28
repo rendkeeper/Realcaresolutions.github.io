@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quote Form – Real Care Solutions LLC</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header><h1>Health-Coverage Quote</h1></header>
+
+  <form id="quoteForm">
+    <section class="person" data-person="primary">
+      <h2>Primary Applicant</h2>
+      <label>Street Address <input type="text" name="address" required></label>
+      <label>ZIP <input type="text" name="zip" pattern="[0-9]{5}" required></label>
+      <label>Phone <input type="tel" name="phone" required></label>
+      <label>Date of Birth <input type="date" name="dob" required></label>
+      <label>Height (inches) <input type="number" name="height" min="0" required></label>
+      <label>Weight (lbs) <input type="number" name="weight" min="0" required></label>
+
+      <fieldset>
+        <legend>Check any conditions that apply</legend>
+        <label><input type="checkbox" name="conditions" value="pregnancy"> Currently pregnant</label>
+        <label><input type="checkbox" name="conditions" value="cancer"> Cancer</label>
+        <label><input type="checkbox" name="conditions" value="diabetes"> Diabetes</label>
+        <label><input type="checkbox" name="conditions" value="stroke"> Stroke</label>
+        <label><input type="checkbox" name="conditions" value="arthritis"> Arthritis</label>
+        <label><input type="checkbox" name="conditions" value="asthma"> Asthma</label>
+        <label><input type="checkbox" name="conditions" value="heart"> Heart disease</label>
+        <label><input type="checkbox" name="conditions" value="mental"> Mental-health disorder</label>
+      </fieldset>
+    </section>
+
+    <button type="button" id="addDep">+ Add Dependent / Spouse</button>
+
+    <label>Estimated Annual Household Income
+      <select name="income" required>
+        <option value="" disabled selected>Select range</option>
+        <option>Under $30,000</option>
+        <option>$30,000–$59,999</option>
+        <option>$60,000–$89,999</option>
+        <option>$90,000–$119,999</option>
+        <option>$120,000–$149,999</option>
+        <option>$150,000+</option>
+      </select>
+    </label>
+
+    <button type="submit">Calculate</button>
+  </form>
+
+  <footer><a href="index.html">← Back</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
